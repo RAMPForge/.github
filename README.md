@@ -13,8 +13,8 @@ components into complete, schema-valid FedRAMP 20x certification packages.
 
 ## Repositories
 
-The code lives on [GitLab](https://gitlab.cee.redhat.com/rampforge).
-This GitHub organization serves as the public-facing home for the project.
+The source code is hosted privately. This GitHub organization serves as
+the public-facing home for the project.
 
 ## License
 
